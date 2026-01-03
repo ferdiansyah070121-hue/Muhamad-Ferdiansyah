@@ -401,14 +401,16 @@
    </main>
    <footer>
     <p><strong id="footerInstitution">Universitas Pamulang</strong></p>
-    <p>© 2025 Muhamad Ferdiansyah (231011401024)</p>
-    <p>Website Ini Dibuat Untuk Matakuliah Pemrograman1</p>
+    <p>Pendidikan Pancasila © 2025 Muhamad Ferdiansyah (231011401024)</p>
+    <p>Website Ini Dibuat Untuk UAS Matakuliah Pemrograman1</p>
    </footer>
   </div>
   <script>
         const defaultConfig = {
             course_title: "📚 Pendidikan Pancasila",
             course_subtitle: "Memahami nilai-nilai Pancasila dalam kehidupan berbangsa dan bernegara",
+            institution_name: "Universitas Indonesia",
+            lecturer_name: "Dr. Ahmad Sutanto, M.Pd"
         };
 
         const meetingContents = {
@@ -991,11 +993,21 @@
             `;
             
             detailDiv.style.display = 'block';
-            detailDiv.scrollIntoView({ behavior: 'smooth' });
+            
+            // Scroll ke atas halaman
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            
+            // Setelah scroll, sembunyikan grid dan tampilkan detail
+            setTimeout(() => {
+                document.querySelector('.meeting-grid').style.display = 'none';
+                document.querySelector('#materi .course-card').style.display = 'none';
+            }, 300);
         }
 
         function closeMeetingDetail() {
             document.getElementById('meetingDetail').style.display = 'none';
+            document.querySelector('.meeting-grid').style.display = 'grid';
+            document.querySelector('#materi .course-card').style.display = 'block';
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
@@ -1031,5 +1043,5 @@
             });
         }
     </script>
- <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9b834257f2bab5b7',t:'MTc2NzQ1MTMwOS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9b8362af652ddd77',t:'MTc2NzQ1MjYzMy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
